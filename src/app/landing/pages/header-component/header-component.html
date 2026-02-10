@@ -1,0 +1,31 @@
+<header class="fixed top-0 w-full z-[100] px-6 py-5 flex justify-between items-center transition-all duration-300 bg-gradient-to-b from-black/80 to-transparent">
+  <div class="flex items-center gap-2">
+    <img src="assets/image/genesisbat.png" alt="Logo" class="h-10 md:h-12 drop-shadow-[0_0_10px_rgba(227,6,19,0.5)] border-2 border-genesis-red rounded-full">
+  </div>
+
+  <nav class="hidden md:flex gap-8 items-center">
+    <a href="#servicios" class="text-white font-bold text-sm hover:text-genesis-red transition-colors tracking-widest uppercase">Servicios</a>
+    <a href="#trabajos" class="text-white font-bold text-sm hover:text-genesis-red transition-colors tracking-widest uppercase">Nuestros Trabajos</a>
+    <a href="#contacto" class="text-white font-bold text-sm hover:text-genesis-red transition-colors tracking-widest uppercase">Contacto</a>
+
+  </nav>
+
+  <button (click)="toggleMenu()" class="md:hidden text-white hover:text-genesis-red transition-colors">
+    <lucide-icon [name]="isMenuOpen ? X : Menu" class="w-8 h-8"></lucide-icon>
+  </button>
+
+  <div class="mobile-menu md:hidden" [class.active]="isMenuOpen">
+    <div class="menu-overlay" (click)="closeMenu()"></div>
+
+    <nav class="menu-content bg-black/95 border-l border-genesis-red/30">
+      <div class="flex flex-col gap-10 p-10 mt-20">
+        <a (click)="closeMenu()" href="#servicios" class="text-2xl font-black text-white hover:text-genesis-red transition-all tracking-tighter uppercase italic">Servicios</a>
+        <a (click)="closeMenu()" href="#trabajos" class="text-2xl font-black text-white hover:text-genesis-red transition-all tracking-tighter uppercase italic">Nuestros Trabajos</a>
+        <a (click)="closeMenu()" href="#contacto" class="text-2xl font-black text-white hover:text-genesis-red transition-all tracking-tighter uppercase italic">Contacto</a>
+
+        <div class="h-[1px] w-full bg-white/10"></div>
+
+      </div>
+    </nav>
+  </div>
+</header>

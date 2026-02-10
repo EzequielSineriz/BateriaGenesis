@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+
+.text-genesis-red {
+  color: #E30613 !important;
+}
+.bg-genesis-red {
+  background-color: #E30613 !important;
+}
+.border-genesis-red {
+  border-color: #E30613 !important;
+}

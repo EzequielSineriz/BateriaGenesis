@@ -1,0 +1,114 @@
+/* Para ocultar la barra de scroll pero mantener la funcionalidad */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.text-stroke-premium {
+    color: transparent;
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.4);
+}
+
+@keyframes bounce-slow {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.animate-bounce-slow {
+    animation: bounce-slow 3s infinite ease-in-out;
+}
+
+/* Contenedor base de la tarjeta */
+.portfolio-card {
+    min-width: 85vw;
+    position: relative;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 1rem;
+    border: 1px solid rgba(255,255,255,0.1);
+    transition: all 500ms;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* restablecer min-width en pantallas md+ (md = 768px) */
+@media (min-width: 768px) {
+    .portfolio-card {
+        min-width: 0;
+    }
+}
+
+/* Imagen de la tarjeta */
+.card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 700ms;
+    transform: none;
+}
+
+/* Escalado al hacer hover en la tarjeta (equivalente a group-hover:scale-110) */
+.portfolio-card:hover .card-img {
+    transform: scale(1.1);
+}
+
+/* El relieve rojo lateral de Nano Banana */
+.card-overlay-red {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    opacity: 0;
+    transition: opacity 500ms;
+    box-shadow: inset 0 0 80px rgba(227, 6, 19, 0.6);
+}
+
+/* Mostrar overlay rojo al hacer hover en la tarjeta */
+.portfolio-card:hover .card-overlay-red {
+    opacity: 1;
+}
+
+.card-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 2rem; /* p-8 => 2rem */
+    background: linear-gradient(to top, rgba(0,0,0,1) 0%, rgba(0,0,0,0.8) 50%, rgba(0,0,0,0) 100%);
+}
+
+.badge-red {
+    color: #E30613;
+    font-weight: 900;
+    font-size: 10px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.card-title {
+    color: #ffffff;
+    font-size: 1.5rem; /* text-2xl */
+    font-weight: 900;
+    text-transform: uppercase;
+    font-style: italic;
+    letter-spacing: -0.05em; /* tracking-tighter approximation */
+}
+
+/* Ajuste de trazo de texto (segundo valor ligeramente distinto en el original) */
+.text-stroke-premium {
+    color: transparent;
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.5);
+}
+
+/* Ocultar scrollbar en móviles (duplicado preservado) */
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+.scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+
+.card-img {
+    filter: contrast(1.1) brightness(0.9);
+}

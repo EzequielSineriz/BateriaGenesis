@@ -1,0 +1,82 @@
+.map-dark {
+  /* Este filtro oscurece el mapa pero mantiene cierta visibilidad del contraste */
+  filter: grayscale(100%) invert(90%) contrast(90%);
+  transition: filter 0.5s ease;
+}
+
+.map-dark:hover {
+  /* Opcional: que recupere un poco de color al pasar el mouse */
+  filter: grayscale(50%) invert(0%) contrast(100%);
+}
+
+.text-stroke-red {
+    color: transparent;
+    -webkit-text-stroke: 1px #E30613;
+}
+
+.social-button-titilante {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.icon-container {
+  position: relative;
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.5);
+  border: 2px solid #E30613; /* El borde rojo fijo */
+  border-radius: 16px;
+  transition: all 0.3s ease;
+}
+
+/* Animación Titilante de Borde y Resplandor */
+.pulse-ring {
+  position: absolute;
+  inset: -4px;
+  border: 2px solid #E30613;
+  border-radius: 20px;
+  animation: titilar-rojo 1.5s infinite;
+  opacity: 0;
+}
+
+@keyframes titilar-rojo {
+  0% {
+    transform: scale(0.9);
+    opacity: 1;
+    box-shadow: 0 0 0 0 rgba(227, 6, 19, 0.7);
+  }
+  70% {
+    transform: scale(1.1);
+    opacity: 0.3;
+    box-shadow: 0 0 20px 10px rgba(227, 6, 19, 0);
+  }
+  100% {
+    transform: scale(1.2);
+    opacity: 0;
+  }
+}
+
+.social-button-titilante:hover .icon-container {
+  transform: translateY(-5px);
+  background: #E30613;
+}
+
+.social-button-titilante:hover .icon-container lucide-icon {
+  color: white !important;
+}
+
+/* Filtro para convertir SVG negro en blanco */
+.whatsapp-white {
+  filter: brightness(0) invert(1);
+}
+
+/* Opcional: Si quieres que al pasar el mouse brille un poco más */
+.social-button-titilante:hover .whatsapp-white {
+  filter: brightness(0) invert(1) drop-shadow(0 0 5px rgba(255,255,255,0.5));
+}

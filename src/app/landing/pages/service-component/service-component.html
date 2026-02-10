@@ -1,0 +1,49 @@
+<section id="servicios" class="relative py-24 overflow-hidden bg-black">
+  <div class="absolute inset-0 z-0">
+    <img src="assets/image/bateri.jpg" class="w-full h-full object-cover opacity-30 fixed-bg">
+    <div class="absolute inset-0 bg-gradient-to-b from-black via-black/80 to-black"></div>
+  </div>
+
+  <div class="container mx-auto px-6 relative z-10">
+    <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+      <div class="animate-fade-in-left">
+        <span class="text-genesis-red font-black tracking-[0.4em] text-xs uppercase mb-2 block">Potencia Certificada</span>
+        <h2 class="text-6xl md:text-8xl font-black text-white uppercase italic leading-none tracking-tighter">
+          Nuestros <br> <span class="text-stroke-premium">Servicios</span>
+        </h2>
+      </div>
+      <p class="text-gray-400 max-w-xs md:text-right font-medium border-r-4 border-genesis-red pr-4">
+        Equipamiento de última generación para el diagnóstico preciso de tu vehículo.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="service-card-premium group">
+        <div class="card-glow"></div>
+        <div class="relative z-10">
+          <lucide-icon [name]="Truck" class="text-genesis-red w-12 h-12 mb-6 transition-transform group-hover:scale-110 group-hover:rotate-6"></lucide-icon>
+          <h3 class="text-2xl font-black text-white uppercase italic">Envío y Colocación</h3>
+          <p class="text-gray-400 mt-4 text-sm leading-relaxed">Llegamos a CABA y GBA en tiempo récord. Instalamos tu batería donde estés.</p>
+        </div>
+      </div>
+
+      <div class="service-card-premium group border-genesis-red/40">
+        <div class="card-glow bg-genesis-red/10"></div>
+        <div class="relative z-10">
+          <lucide-icon [name]="Activity" class="text-genesis-red w-12 h-12 mb-6 transition-transform group-hover:scale-110 group-hover:rotate-6"></lucide-icon>
+          <h3 class="text-2xl font-black text-white uppercase italic">Control de Carga</h3>
+          <p class="text-gray-400 mt-4 text-sm leading-relaxed">Testeamos el alternador y el consumo del vehículo para asegurar una vida útil óptima.</p>
+        </div>
+      </div>
+
+      <div class="service-card-premium group">
+        <div class="card-glow"></div>
+        <div class="relative z-10">
+          <lucide-icon [name]="ShieldCheck" class="text-genesis-red w-12 h-12 mb-6 transition-transform group-hover:scale-110 group-hover:rotate-6"></lucide-icon>
+          <h3 class="text-2xl font-black text-white uppercase italic">Garantía Directa</h3>
+          <p class="text-gray-400 mt-4 text-sm leading-relaxed">Gestión inmediata de tu garantía de 12 meses por ser venta directo de fábrica.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
